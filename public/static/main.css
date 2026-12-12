@@ -250,3 +250,13 @@ span.line {
     display: block;
     margin: auto;
 }
+/* Preserve the existing Bulma burger geometry with native button semantics. */
+button.navbar-burger {
+    border: 0;
+    background: transparent;
+}
+
+button.navbar-burger:focus-visible {
+    outline: 2px solid #3273dc;
+    outline-offset: -4px;
+}

@@ -8,7 +8,7 @@
   <meta content='#ffffff' name='theme-color' />
   <link href='/static/bulma.min.css' rel='stylesheet'>
   <link href='/static/main.css' rel='stylesheet'>
-  <script src='/static/main.js'></script>
+  <script src='/static/main.js' defer></script>
 </head>
 <!-- Google tag (gtag.js) -->
 <script async src='https://www.googletagmanager.com/gtag/js?id=G-F04WN7D6NF'></script>
@@ -25,44 +25,29 @@
 </script>
 <body>
 <div>
-  <nav aria-label='main navigation' class='navbar nav-shadow' role='navigation'>
+  <nav aria-label='主导航' class='navbar nav-shadow'>
     <div class='container'>
       <div class='navbar-brand'>
         <a class='navbar-item is-size-5' href='/' style='font-weight: bold'>
           网站数据卡片
         </a>
-        <a aria-expanded='false' aria-label='menu' class='navbar-burger burger' data-target='mainNavbar'
-           role='button'>
+        <button type='button' class='navbar-burger burger' aria-label='导航菜单'
+                aria-controls='mainNavbar' aria-expanded='false'>
           <span aria-hidden='true'></span>
           <span aria-hidden='true'></span>
           <span aria-hidden='true'></span>
-        </a>
+        </button>
       </div>
       <div class='navbar-menu' id='mainNavbar'>
         <div class='navbar-start'>
           <a class='navbar-item' href='/'> 首页 </a>
           <a class='navbar-item' href='https://iamazing.cn/page/stats-cards'
              target='_blank'> 帮助 </a>
-          <a class='navbar-item' href='/reward.html'> 赞赏 </a>
+          <a class='navbar-item' href='/reward.html' aria-current='page'> 赞赏 </a>
         </div>
       </div>
     </div>
   </nav>
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
-      if ($navbarBurgers.length > 0) {
-        $navbarBurgers.forEach(el => {
-          el.addEventListener('click', () => {
-            const target = el.dataset.target;
-            const $target = document.getElementById(target);
-            el.classList.toggle('is-active');
-            $target.classList.toggle('is-active');
-          });
-        });
-      }
-    });
-  </script>
   <div class='container'>
     <div class='normal-container'>
       <div class='card'>
